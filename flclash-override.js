@@ -4,7 +4,7 @@
 const STYLE = "capsule";
 
 function main(config) {
-  const BASE = "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/" + STYLE + "/";
+  const BASE = "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/" + STYLE + "/";
   const map = {
     "寒烨云": "hanyeyun",
     "ChatGPT": "chatgpt",

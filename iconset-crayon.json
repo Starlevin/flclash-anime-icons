@@ -1,46 +1,46 @@
 {
   "name": "Anime crayon",
-  "description": "二次元蜡笔涂鸦 策略组图标 @Starlevin/flclash-anime-icons",
+  "description": "二次元策略组图标 蜡笔风 @Starlevin/flclash-anime-icons",
   "icons": [
     {
       "name": "寒烨云.png",
-      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/hanyeyun.png"
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/hanyeyun.png"
     },
     {
       "name": "ChatGPT.png",
-      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/chatgpt.png"
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/chatgpt.png"
     },
     {
       "name": "Gemini.png",
-      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/gemini.png"
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/gemini.png"
     },
     {
       "name": "Muse.png",
-      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/muse.png"
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/muse.png"
     },
     {
       "name": "Claude.png",
-      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/claude.png"
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/claude.png"
     },
     {
       "name": "Pornhub.png",
-      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/pornhub.png"
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/pornhub.png"
     },
     {
       "name": "Xvideos.png",
-      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/xvideos.png"
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/xvideos.png"
     },
     {
       "name": "日本.png",
-      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/japan.png"
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/japan.png"
     },
     {
       "name": "台湾.png",
-      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/taiwan.png"
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/taiwan.png"
     },
     {
       "name": "其他国家.png",
-      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/others.png"
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/others.png"
     }
   ]
 }
