@@ -1,0 +1,126 @@
+{
+  "name": "Anime All (3 styles)",
+  "description": "二次元策略组图标三套合集：胶囊眼极简/水彩涂鸦/蜡笔涂鸦 @Starlevin/flclash-anime-icons",
+  "icons": [
+    {
+      "name": "寒烨云-胶囊.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/hanyeyun.png"
+    },
+    {
+      "name": "ChatGPT-胶囊.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/chatgpt.png"
+    },
+    {
+      "name": "Gemini-胶囊.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/gemini.png"
+    },
+    {
+      "name": "Muse-胶囊.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/muse.png"
+    },
+    {
+      "name": "Claude-胶囊.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/claude.png"
+    },
+    {
+      "name": "Pornhub-胶囊.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/pornhub.png"
+    },
+    {
+      "name": "Xvideos-胶囊.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/xvideos.png"
+    },
+    {
+      "name": "日本-胶囊.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/japan.png"
+    },
+    {
+      "name": "台湾-胶囊.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/taiwan.png"
+    },
+    {
+      "name": "其他国家-胶囊.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/others.png"
+    },
+    {
+      "name": "寒烨云-水彩.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/watercolor/hanyeyun.png"
+    },
+    {
+      "name": "ChatGPT-水彩.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/watercolor/chatgpt.png"
+    },
+    {
+      "name": "Gemini-水彩.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/watercolor/gemini.png"
+    },
+    {
+      "name": "Muse-水彩.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/watercolor/muse.png"
+    },
+    {
+      "name": "Claude-水彩.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/watercolor/claude.png"
+    },
+    {
+      "name": "Pornhub-水彩.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/watercolor/pornhub.png"
+    },
+    {
+      "name": "Xvideos-水彩.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/watercolor/xvideos.png"
+    },
+    {
+      "name": "日本-水彩.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/watercolor/japan.png"
+    },
+    {
+      "name": "台湾-水彩.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/watercolor/taiwan.png"
+    },
+    {
+      "name": "其他国家-水彩.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/watercolor/others.png"
+    },
+    {
+      "name": "寒烨云-蜡笔.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/hanyeyun.png"
+    },
+    {
+      "name": "ChatGPT-蜡笔.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/chatgpt.png"
+    },
+    {
+      "name": "Gemini-蜡笔.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/gemini.png"
+    },
+    {
+      "name": "Muse-蜡笔.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/muse.png"
+    },
+    {
+      "name": "Claude-蜡笔.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/claude.png"
+    },
+    {
+      "name": "Pornhub-蜡笔.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/pornhub.png"
+    },
+    {
+      "name": "Xvideos-蜡笔.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/xvideos.png"
+    },
+    {
+      "name": "日本-蜡笔.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/japan.png"
+    },
+    {
+      "name": "台湾-蜡笔.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/taiwan.png"
+    },
+    {
+      "name": "其他国家-蜡笔.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/crayon/others.png"
+    }
+  ]
+}
