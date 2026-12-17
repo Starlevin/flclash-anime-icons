@@ -1,0 +1,46 @@
+{
+  "name": "Anime capsule",
+  "description": "二次元胶囊眼极简 策略组图标 @Starlevin/flclash-anime-icons",
+  "icons": [
+    {
+      "name": "寒烨云.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/hanyeyun.png"
+    },
+    {
+      "name": "ChatGPT.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/chatgpt.png"
+    },
+    {
+      "name": "Gemini.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/gemini.png"
+    },
+    {
+      "name": "Muse.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/muse.png"
+    },
+    {
+      "name": "Claude.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/claude.png"
+    },
+    {
+      "name": "Pornhub.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/pornhub.png"
+    },
+    {
+      "name": "Xvideos.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/xvideos.png"
+    },
+    {
+      "name": "日本.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/japan.png"
+    },
+    {
+      "name": "台湾.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/taiwan.png"
+    },
+    {
+      "name": "其他国家.png",
+      "url": "https://cdn.jsdelivr.net/gh/Starlevin/flclash-anime-icons@main/icons/capsule/others.png"
+    }
+  ]
+}
