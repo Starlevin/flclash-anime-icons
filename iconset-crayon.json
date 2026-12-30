@@ -41,6 +41,126 @@
     {
       "name": "其他国家.png",
       "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/others.png"
+    },
+    {
+      "name": "节点选择.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/proxy.png"
+    },
+    {
+      "name": "自动选择.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/auto.png"
+    },
+    {
+      "name": "故障转移.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/fallback.png"
+    },
+    {
+      "name": "全局直连.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/direct.png"
+    },
+    {
+      "name": "广告拦截.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/reject.png"
+    },
+    {
+      "name": "漏网之鱼.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/final.png"
+    },
+    {
+      "name": "香港.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/hongkong.png"
+    },
+    {
+      "name": "美国.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/usa.png"
+    },
+    {
+      "name": "新加坡.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/singapore.png"
+    },
+    {
+      "name": "韩国.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/korea.png"
+    },
+    {
+      "name": "英国.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/uk.png"
+    },
+    {
+      "name": "德国.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/germany.png"
+    },
+    {
+      "name": "Grok.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/grok.png"
+    },
+    {
+      "name": "Perplexity.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/perplexity.png"
+    },
+    {
+      "name": "Copilot.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/copilot.png"
+    },
+    {
+      "name": "Cursor.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/cursor.png"
+    },
+    {
+      "name": "Midjourney.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/midjourney.png"
+    },
+    {
+      "name": "Telegram.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/telegram.png"
+    },
+    {
+      "name": "YouTube.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/youtube.png"
+    },
+    {
+      "name": "Netflix.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/netflix.png"
+    },
+    {
+      "name": "Bilibili.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/bilibili.png"
+    },
+    {
+      "name": "Disney+.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/disney.png"
+    },
+    {
+      "name": "Spotify.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/spotify.png"
+    },
+    {
+      "name": "TikTok.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/tiktok.png"
+    },
+    {
+      "name": "Twitter.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/twitter.png"
+    },
+    {
+      "name": "Discord.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/discord.png"
+    },
+    {
+      "name": "Google.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/google.png"
+    },
+    {
+      "name": "GitHub.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/github.png"
+    },
+    {
+      "name": "Apple.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/apple.png"
+    },
+    {
+      "name": "Steam.png",
+      "url": "https://raw.githubusercontent.com/Starlevin/flclash-anime-icons/main/icons/crayon/steam.png"
     }
   ]
 }
